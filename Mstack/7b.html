@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Window Object Example</title>
+</head>
+<body>
+<h1>24B11CS395</h1>
+    <h1>Window <Object> Demo</Object></h1>
+    <button onclick="showWindowInfo()">show Window Info</button>
+    <button onclick="openNewWindow()">Open New Window </button>
+    <button onclick="closenewWindow()">Close New Window</button>
+
+    <div id="output"></div>
+    <script> let newWin;  //to store reference of opened window
+        function showWindowInfo(){
+            let width=window.innerWidth;
+            let height=window.innerHeight;
+            let locationHref=window.location.href;
+
+            //Display info
+            document.getElementById("output").innerHTML=
+            "Window Width: "+width+ "px<br>"+
+            "Window Height:"+height+"px<br>"+
+            "Current URL: "+locationHref;
+        }
+
+        function openNewWindow(){
+            //using window.open()
+            newWin=window.open("https://www.google.com","Example","width=400,height=300");
+        }
+
+        function closenewWindow(){
+            //Using Window.close()
+            if (newWin){
+                newWin.close
+            }
+        }
+    </script>
+    
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

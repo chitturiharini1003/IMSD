@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Araryu Object Properties and methods</title>
+</head>
+<body>
+<h1>24B11CS395</h1>
+    <h2>Array Objet Example</h2>
+    <p id="output"></p>
+
+    <script>
+        // creating an array
+        let fruits=["Apple", "Banana", "Mango"];
+
+        //Array property:length
+        let length=fruits.length;
+
+        //Array methods
+        fruits.push("Orange"); //Adds an element at the end
+        fruits.unshift("Grapes"); // Adds an element at the beginnning
+        let last=fruits.pop(); //removes the last element
+        let first=fruits.shift(); //Removes the first elemnet
+        let sorted=fruits.sort(); //Sorts the array
+        let joined=fruits.join(","); //Joins elements as a string
+
+        //Dispaly results
+        document.getElementById("output").innerHTML=
+        "<b>Original length:<b>" + length + "<br>" + "<b>After push & unshift:</b> Apple ,Banana, Mango ,Orange , Grapes<br>"+
+        "<b>Removed Last:</b>"+last+"<br>"+
+        "<br>Sorted Array:</b>"+sorted+"<br>"+
+        "<br>Joined as string:</b>"+joined;
+    </script>
+</body>
+</html>

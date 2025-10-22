@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Thumbnail Image Gallery</title>
+    <style>
+         body {
+             front-family: Arial, Sans-serif;
+             text-align: center;
+          }
+         .gallery {
+            display: flex;
+            flex_wrap: wrap; 
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px; 
+     }
+     .gallery a img {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top:20px;
+      }
+     .gallery a img {
+          width: 100px;
+          height:100px;
+          object-fit: cover;
+          border: 2px solid #ccc;
+          border-radius: 8px;
+          transition: transform 0.3s;
+}
+   .gallery a img.hover {
+    transform: scale(1.1);
+    border colour: #666;
+}
+</style>
+</head>
+<body>
+   
+
+    <h1>MY IMAGE GALLERY</h1>
+    <p>click on a thumbnail to view the full-sized image</p>
+
+  <div class="gallery">
+        <a href="C:\Users\chitt\OneDrive\Pictures\download.jpeg" target="_blank">
+        <img src="C:\Users\chitt\OneDrive\Pictures\download.jpeg">
+   </a>
+       <a href="C:\Users\chitt\OneDrive\Pictures\krishna-hd-wallpaper-for-pc.jpg" target="_blank">
+        <img src="C:\Users\chitt\OneDrive\Pictures\krishna-hd-wallpaper-for-pc.jpg">
+  </a>
+       <a href="C:\Users\chitt\OneDrive\Pictures\peak2.jpg" target="_blank">
+       <img src="C:\Users\chitt\OneDrive\Pictures\peak2.jpg">
+</a>
+
+</div>
+</body>
+</html>

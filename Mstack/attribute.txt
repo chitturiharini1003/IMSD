@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+     <title>Simple Attribute Selector</title>
+     <style>
+       /* Select input with type="text" */
+       input[type="text"] {
+         background-color : lightyellow ;
+    }
+
+    /*Select link with targets="_blank" */
+    a[target="_blank"]{
+    color : red;
+ }
+
+  /* Select imag with alt attribute */
+  imag[alt] {
+   border: 2px solid green;
+  }
+</style>
+</head>
+<body>
+
+<h2>Attribute Selector Demo</h2>
+
+<input type="text" placeholder="Enter your name"><br><br>
+
+<a href="www.google.com" target="_blank">Open in New Tab</a><br><br>
+
+<img src="C:\Users\chitt\OneDrive\Pictures\krishna-hd-wallpaper-for-pc.jpg" alt="Sample Image" width="100" height="100">
+
+</body>
+</html>
+

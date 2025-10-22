@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Javascript Output Method</h1>
+    <button onclick="showAlert()">Show show Alert</button> 
+    <button onclick="logToconsole()">Log to console</button> 
+    <button onclick="(writetodocument)">Write to Document</button>
+    <button onclick="updateDOM()">Update DOM</button>  
+    <div id="OutputArea">Output Will Appear here...</div>
+    <script>
+        //1.Alert Box
+        function showAlert(){
+            alert("This is alert box");
+        }
+        //2.Console Box
+        function logToconsole(){
+            console.log("This is Console Box");
+        }
+        //3.Document Write
+        function writetodocument(){
+            document.write("This is Document Box");
+
+        }
+        //4. DOM manipulation
+        function updateDOM(){
+            document.getElementById("OutputArea").innerText="This text was inserted using DOM manipulation.";
+
+        }
+    </script>
+</body>
+</html>
